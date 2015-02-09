@@ -12,6 +12,7 @@
 
 * Programme de fidélisation de l'internaute avec un concours des plus grandes contributions en événements
 
+* Suppression des anciens événements avec des scripts automatiques en arrière-plan
 
 **Fonctionnalités optionnelles**
 * Administration: utilisateurs et événements
