@@ -17,6 +17,8 @@
 **Fonctionnalités optionnelles**
 * Administration: utilisateurs et événements
 
+* Flux RSS
+
 * Google Analytics
 
 * Connexion avec d'autres réseaux sociaux
