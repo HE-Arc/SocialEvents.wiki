@@ -35,4 +35,10 @@ Mathieu, Michael, Vincent: XP draft maquette + design //// Mathieu: Rails //// M
 
 2h30
 
-## 2015-02-xx
+## 2015-02-20
+
+* Base de données : ajout de champs flags pour état de publication d'un événement & fetching des événements d'un utilisateur
+* Discussions sur le design CSS
+* Préparation contrôleur événement et importation
+
+Mathieu, Michael, Vincent: XP
