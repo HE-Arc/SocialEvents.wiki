@@ -6,8 +6,9 @@
 
 ## Maquette
 
-
+![Maquette](http://image.noelshack.com/fichiers/2015/08/1424423440-maquette.png)
 
 
 ## Base de données
 
+![Modèle de la base de données](http://image.noelshack.com/fichiers/2015/08/1424423444-model.png)
