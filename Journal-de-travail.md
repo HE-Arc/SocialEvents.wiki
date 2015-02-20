@@ -42,3 +42,5 @@ Mathieu, Michael, Vincent: XP draft maquette + design //// Mathieu: Rails //// M
 * Préparation contrôleur événement et importation
 
 Mathieu, Michael, Vincent: XP
+
+1h00
