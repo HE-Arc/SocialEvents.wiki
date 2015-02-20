@@ -7,6 +7,10 @@
 * Mise en place GitHub et projet Rails
 * Recherches sur Gems pour authentification Facebook et Graph API Facebook
 
+Mathieu, Michael: XP
+
+3h00
+
 ## 2015-02-11
 
 * Etat de l'art
@@ -15,9 +19,20 @@
 * Choix des Gems Facebook: Koala pour Graph API, Devise et OmniAuth pour authentification Facebook
 * Création de la base de données : migrations et modèles sur Rails
 
+Mathieu, Michael, Vincent: XP
+
+3h30
+
 ## 2015-02-19
 
-* Réalisation de la maquette du site
+* Réalisation de la maquette du site, version papier et version améliorée électronique
 * Suppression des fonctionnalités inutiles de Devise (compte standard => inscription, mot de passe perdu, etc.)
-* Réalisation du canevas de base du design HTML
+* Réalisation du canevas de base du design HTML, choix des couleurs, etc.
+* Ajout du contrôleur principal d'accueil du site
+* Fonctionnalités d'affichage du profil d'un utilisateur et de listing des utilisateurs: contrôleur de ressource User
 
+Mathieu, Michael, Vincent: XP draft maquette + design //// Mathieu: Rails //// Michael: maquette approfondie //// Vincent: canevas HTML/CSS
+
+2h30
+
+## 2015-02-xx
