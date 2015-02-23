@@ -44,3 +44,8 @@ Mathieu, Michael, Vincent: XP draft maquette + design //// Mathieu: Rails //// M
 Mathieu, Michael, Vincent: XP
 
 1h00
+
+## 2015-02-22
+
+* Mathieu [1h15] : listing des tops contributeurs, affichage du nb de contributions dans le profil; utilisation de requête SQL directement, car données + agrégation count + group + left join avec condition
+* Pendant ce temps-là, Vincent fait du CSS3 et de la structuration HTML de la page principale, basée sur la maquette
