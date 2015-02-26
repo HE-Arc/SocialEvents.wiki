@@ -49,3 +49,7 @@ Mathieu, Michael, Vincent: XP
 
 * Mathieu [1h15] : listing des tops contributeurs, affichage du nb de contributions dans le profil; utilisation de requête SQL directement, car données + agrégation count + group + left join avec condition
 * Pendant ce temps-là, Vincent fait du CSS3 et de la structuration HTML de la page principale, basée sur la maquette
+
+## 2015-02-26
+
+* Michael [6h30] : Utilisation de la gem Koala pour pouvoir authentifier un utilisateur, récupérer un token valide (utilisant l'application Facebook). Récupération des lieux environnant et affichage de leur événements respectifs
