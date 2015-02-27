@@ -50,6 +50,15 @@ Mathieu, Michael, Vincent: XP
 * Mathieu [1h15] : listing des tops contributeurs, affichage du nb de contributions dans le profil; utilisation de requête SQL directement, car données + agrégation count + group + left join avec condition
 * Pendant ce temps-là, Vincent fait du CSS3 et de la structuration HTML de la page principale, basée sur la maquette
 
+## 2015-02-23/45
+
+* Mathieu [2h00] : listing des événements, détail d'un événement, génération de quelques seeds des données, premiers essais avec bouton d'importation asynchrone d'événements et notification GUI (ajax)
+
 ## 2015-02-26
 
 * Michael [6h30] : Utilisation de la gem Koala pour pouvoir authentifier un utilisateur, récupérer un token valide (utilisant l'application Facebook). Récupération des lieux environnant et affichage de leur événements respectifs
+* Mathieu [6h30] : intégration de gems DelayedJob pour tâches lourdes en arrière-plan & préparation du canevas pour intégration du code d'importation d'événements avec Koala. //// Modifications des modèles et leurs méthodes de recherche pour meilleur plug'n'play lors de l'intégration du design.
+
+## 2015-02-27
+
+* Tous [1h30] : Application Facebook de test, design, discussions, intégration en partie Koala en tâche de fond, intégration design, ...
