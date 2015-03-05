@@ -62,3 +62,10 @@ Mathieu, Michael, Vincent: XP
 ## 2015-02-27
 
 * Tous [1h30] : Application Facebook de test, design, discussions, intégration en partie Koala en tâche de fond, intégration design, ...
+
+## 2015-03-05
+
+* Tous XP [1h30] : Design et dynamisme Javascript et AJAX
+* Michael [1h30] : fetching événements
+* Mathieu [2h30] : suite dynamisme javascript et AJAX
+* Vincent : suite design
