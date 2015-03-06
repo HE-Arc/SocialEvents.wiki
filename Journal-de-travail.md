@@ -69,3 +69,9 @@ Mathieu, Michael, Vincent: XP
 * Michael [+1h30] : fetching événements
 * Mathieu [+3h30] : suite dynamisme javascript et AJAX (filtre des événements dynamiques avec requête AJAX, cases à cocher exclusive entre les options "all" et les options de détails, etc.)
 * Vincent : suite design
+
+## 2015-03-06
+
+[1h30]
+* Vincent : design, dynamisme jQuery pour remplir la page après requêtes AJAX
+* Michael, Mathieu : tests de déploiement sur serveur externe
