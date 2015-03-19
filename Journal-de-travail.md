@@ -86,7 +86,11 @@ Mathieu, Michael, Vincent: XP
 [3h00]
 * XP: Atelier Capistrano, identifications de problèmes avec les seeds et configurations pour déploiement, tests, etc.
 
+## 2015-03-15
+
+* Michael [3h00] : bases de données cantons
+
 ## 2015-03-19
 
 * Mathieu [3h00] : Correction de problèmes avec URL Ajax, formats de dates pour seeding, ...
-* 
+* Michael [3h00] : Correction date de fin, sélection du canton pour importation, changement BD seeds cantons
