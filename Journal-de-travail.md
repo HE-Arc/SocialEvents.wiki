@@ -75,3 +75,18 @@ Mathieu, Michael, Vincent: XP
 [1h30]
 * Vincent : design, dynamisme jQuery pour remplir la page après requêtes AJAX
 * Michael, Mathieu : tests de déploiement sur serveur externe
+
+## 2015-03-07
+
+* Mathieu [0h45] : listing events dans profil & suppression (dépublication), corrections de problèmes tel que SQL Like
+* Vincent [3h+] : scroll infini, google maps API, seeds
+
+## 2015-03-12
+
+[3h00]
+* XP: Atelier Capistrano, identifications de problèmes avec les seeds et configurations pour déploiement, tests, etc.
+
+## 2015-03-19
+
+* Mathieu [3h00] : Correction de problèmes avec URL Ajax, formats de dates pour seeding, ...
+* 
