@@ -94,3 +94,6 @@ Mathieu, Michael, Vincent: XP
 
 * Mathieu [3h00] : Correction de problèmes avec URL Ajax, formats de dates pour seeding, ...
 * Michael [3h00] : Correction date de fin, sélection du canton pour importation, changement BD seeds cantons
+
+## 2015-03-20
+* Michael [2h00] : Ajout d'un algo permettant de définir la catégorie selon l'événement. Ajout d'image dans assets pour les événements ne possédant pas d'image. Ainsi on pourra tout de même affiché une image selon la catégorie de l'événement.
