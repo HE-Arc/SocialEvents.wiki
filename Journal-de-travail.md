@@ -96,4 +96,6 @@ Mathieu, Michael, Vincent: XP
 * Michael [3h00] : Correction date de fin, sélection du canton pour importation, changement BD seeds cantons
 
 ## 2015-03-20
+
 * Michael [2h00] : Ajout d'un algo permettant de définir la catégorie selon l'événement. Ajout d'image dans assets pour les événements ne possédant pas d'image. Ainsi on pourra tout de même affiché une image selon la catégorie de l'événement.
+* Mathieu [2h00] : Corrections de bugs (filtrage par dates d'événement, URL ajax selon l'URL de l'app Rails, ...), Tests d'importation, Définition des éléments futurs à modifier: design, fonctionnalités, etc.
