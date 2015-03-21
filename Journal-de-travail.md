@@ -101,3 +101,7 @@ Mathieu, Michael, Vincent: XP
 * Mathieu [3h00] : 
 ** Corrections de bugs (filtrage par dates d'événement, URL ajax selon l'URL de l'app Rails, ...), Tests d'importation, Définition des éléments futurs à modifier: design, fonctionnalités, etc. 
 ** Intégration script d'import d'événements avec tâche et améliorations diverses
+
+## 2015-03-21
+
+* Mathieu [1h30] : nettoyage de la gestion des utilisateurs via Devise et OmniAuth Facebook (routes, fonctionnalité inutilisée comme forcer l'adresse email si non autorisée via FB, etc.), échappement HTML avec résultats AJAX
