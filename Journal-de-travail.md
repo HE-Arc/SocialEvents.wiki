@@ -117,3 +117,9 @@ Mathieu, Michael, Vincent: XP
   * Configuration des images par défaut si cover inexistante dans /public et intégration dans le code. 
   * Correction des bugs d'URL incorrectes en production avec sous-dossier. 
   * Améliorations des fonctionnalités de recherches et filtrage : mode recherche / mode filtrage, sauvegarde/restauration des paramètres via cookies en jQuery.
+
+## 2015-03-28
+
+* Mathieu [1h00] :
+  * Titre de l'événement ajouté en "overlay" sur l'image cover
+  * Diverses infos dans détails de l'événement
