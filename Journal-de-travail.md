@@ -105,3 +105,15 @@ Mathieu, Michael, Vincent: XP
 ## 2015-03-21
 
 * Mathieu [1h30] : nettoyage de la gestion des utilisateurs via Devise et OmniAuth Facebook (routes, fonctionnalité inutilisée comme forcer l'adresse email si non autorisée via FB, etc.), échappement HTML avec résultats AJAX
+
+## 2015-03-26
+
+* Mathieu [4h00] : nettoyage de la tâche d'importation, gestion d'une liste d'événements vides AJAX, recherche et correction de problèmes d'importation d'événements
+
+## 2015-03-27
+
+* Mathieu [7h00] : 
+  * Tests en production avec gem delayed_job, recherche et correction de bugs sur le serveur de production (date et version Ruby 2.2.1 bugguée!). 
+  * Configuration des images par défaut si cover inexistante dans /public et intégration dans le code. 
+  * Correction des bugs d'URL incorrectes en production avec sous-dossier. 
+  * Améliorations des fonctionnalités de recherches et filtrage : mode recherche / mode filtrage, sauvegarde/restauration des paramètres via cookies en jQuery.
