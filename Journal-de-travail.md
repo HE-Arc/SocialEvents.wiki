@@ -123,3 +123,10 @@ Mathieu, Michael, Vincent: XP
 * Mathieu [1h00] :
   * Titre de l'événement ajouté en "overlay" sur l'image cover
   * Diverses infos dans détails de l'événement
+
+## 2015-04-01
+
+* Mathieu [2h30]
+  * Détection de la première connexion
+  * Correction de problèmes avec Devise, Scroll infini, chemins des cookies
+  * CSS, cover cliquable, etc.
