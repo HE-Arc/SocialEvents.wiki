@@ -123,6 +123,10 @@ Mathieu, Michael, Vincent: XP
 * Mathieu [1h00] :
   * Titre de l'événement ajouté en "overlay" sur l'image cover
   * Diverses infos dans détails de l'événement
+* Michael [2h15] : 
+  * Corrections de la base de données pour la table localités
+  * Différents tests pour l'api Facebook
+  * Gestion des conflits
 
 ## 2015-04-01
 
