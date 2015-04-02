@@ -145,3 +145,10 @@ Mathieu, Michael, Vincent: XP
   * L'utilisateur est notifié lorsque le fetching des événements est terminé
   * Page utilisateur à été entièrement refaites
 La plupart du temps en XP avec Mathieu
+
+* Mathieu [7h00]
+  * Image de profil Facebook
+  * Animation des notifications et messages de bienvenue / first-login
+  * Nettoyage du code, langue + test en production
+  * Suppression de tous les événements d'un utilisateur
+La plupart du temps en XP avec Michael
