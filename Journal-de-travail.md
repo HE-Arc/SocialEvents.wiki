@@ -138,3 +138,10 @@ Mathieu, Michael, Vincent: XP
   * Changement de design de la page principale uniquement
   * Correction et amélioration du css
   * Correction des merges
+
+## 2015-04-02
+* Michael [7h00]
+  * Grosse mise à jour du design
+  * L'utilisateur est notifié lorsque le fetching des événements est terminé
+  * Page utilisateur à été entièrement refaites
+La plupart du temps en XP avec Mathieu
