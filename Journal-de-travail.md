@@ -130,3 +130,7 @@ Mathieu, Michael, Vincent: XP
   * Détection de la première connexion
   * Correction de problèmes avec Devise, Scroll infini, chemins des cookies
   * CSS, cover cliquable, etc.
+* Michael [3h00]
+  * Changement de design de la page principale uniquement
+  * Correction et amélioration du css
+  * Correction des merges
