@@ -1,6 +1,6 @@
 # Implémentation et documentation technique
 
-L'implémentation respecte ce qui a été définit dans la [[Conception]]. Les fonctionnalités optionnelles n'ont pas été implémentées, car le budget temps a été dépassé et elles ne répondaient à aucune besoin primordial de l'application.
+L'implémentation respecte ce qui a été définit dans la [[Conception]]. Toutes les fonctionnalités principales ont été réalisées, avec quelques extensions et améliorations. Les fonctionnalités optionnelles n'ont pas été implémentées, car le budget temps a été dépassé et elles ne répondaient à aucune besoin primordial de l'application.
 
 ## Spécificités d'implémentation
 
