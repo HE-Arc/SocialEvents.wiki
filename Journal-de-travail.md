@@ -152,3 +152,11 @@ La plupart du temps en XP avec Mathieu
   * Nettoyage du code, langue + test en production
   * Suppression de tous les événements d'un utilisateur
 La plupart du temps en XP avec Michael
+
+## 2015-04-04
+
+* Mathieu [6h00]
+  * Nettoyage
+  * Corrections de bugs, CSS, ... exp. token CSRF sur des formulaires ajoutés en AJAX
+  * Améliorations diverses et variées
+  * Ecriture Wiki
