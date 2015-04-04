@@ -76,6 +76,7 @@ Ci-dessous quelques précisions sur les codes réalisées.
 | ---------- | ---------- |
 | Environments/Production, Deploy/production | Configuration du mode production sur le serveur de déploiement (via capistrano) |
 | Initializers/Delayed_Job, Initializers/Tasks | Initialisation des tâches en arrière plan, avec configuration des logs `log/delayed_jobs.log` & des tâches planifiées récurrentes. |
+| Initializers/Assets | Configuration des fichiers JavaScript pour GMail à précompiler. Ces fichiers sont ensuite utilisés dans une seule vue, avec une remplissage de contenu d'une zone `yield` du layout de l'application. |
 | Initializers/Devise | Initialisation de Devise |
 | App.yml | Configuration des secrets de l'application, non inclus dans Git |
 
