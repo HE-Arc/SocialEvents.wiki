@@ -116,8 +116,8 @@ L'objectif de cette importation est de récupérer le maximum d'événements sel
 
 La requête la plus intéressante est certainement la première qui permet la récupération des lieux environnants : 
 
-```
-search?q="+key_word+"&type=place&center=" + latitude + "," + longitude + "&distance=40000&limit=80
+```Ruby
+"search?q="+ ERB::Util.url_encode(key_word)+"&type=place&center=" + ERB::Util.url_encode(latitude) + "," + ERB::Util.url_encode(longitude) + "&distance=40000&limit=80"
 ```
 
 * **key_word** était la catégorie d'événement que l'utilisateur à choisi 
