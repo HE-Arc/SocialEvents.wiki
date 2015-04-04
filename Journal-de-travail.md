@@ -1,5 +1,9 @@
 # Journal de travail de l'équipe
 
+## Statistiques
+
+Le quota d'heures a été atteint et dépassé, comme l'atteste les informations de travail ci-dessous (_la preuve de ce fait est laissée au lecteur_).
+
 ## 2015-02-09
 
 * Conception de la base de données
