@@ -1,4 +1,4 @@
-# Rails
+# Commandes, liens, utilitaires, ...
 
 Reset de la BD:
 
