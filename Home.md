@@ -4,10 +4,6 @@ Réalisé par Michael Carracio, Vincent Déruaz et Mathieu Rosser.
 
 ***
 
-* [[Fonctionnalités du site]]
-
-* [[Répartition des tâches]]
-
 * [[Conception]]
 
 * [[Implémentation]]
