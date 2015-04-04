@@ -12,11 +12,13 @@ En production:
 
 * Seed de la BD : ` RAILS_ENV=production rake db:seed`
 
+***
+
 Authentification Devise+OmniAuth+Facebook
   * http://sourcey.com/rails-4-omniauth-using-devise-with-twitter-facebook-and-linkedin/
   * https://deepakrip007.wordpress.com/2013/10/28/facebook-connect-integration-using-devise-and-omniauth-in-rails-app/
 
-Faire des COUNT() avec des associations... Ou comment écrire plus rapidement du code en SQL qu'utiliser Rails:
+Faire des COUNT() avec des associations... _Ou comment écrire plus rapidement du code en SQL qu'utiliser Rails_:
   * http://jan.varwig.org/archive/rails-association-collection-size-though-joins
 
 Comparaisons sans casse ILIKE avec Postgres:
@@ -24,10 +26,6 @@ Comparaisons sans casse ILIKE avec Postgres:
 
 Injection SQL ou comment les éviter en Rails:
   * http://stackoverflow.com/questions/2962263/rails-sql-injection
-
-CoffeeScript pour les débutants:
-  * https://css-tricks.com/jquery-coffeescript/
-  * http://coffeescript.org/
 
 Récupérer des éléments dans un tableau avec unicité ~> _pluck_
   * http://stackoverflow.com/questions/9869870/how-to-get-a-single-columns-values-into-an-array
@@ -37,9 +35,6 @@ Géolocalisation avec Rails:
 
 Ruby et les dates - Formatage pour les serveurs de production trop à jour et donc buggué:
   * https://hackhands.com/format-datetime-ruby/
-
-TurboLinks et jQuery, notre cauchemar à tous:
-  * https://coderwall.com/p/ypzfdw/faster-page-loads-with-turbolinks
 
 Eviter les injections en JavaScript+jQuery comme un boss:
   * http://stackoverflow.com/questions/6544564/url-encode-a-string-in-jquery-for-an-ajax-request
@@ -59,6 +54,15 @@ Ajouter un nouveau type de données dans _flash session data_ (un nouveau warnin
 
 Facebook Graph API et image de profil, ou comment ajouter facilement un oubli:
   * http://stackoverflow.com/questions/3012905/how-can-i-display-the-users-profile-pic-using-the-facebook-graph-api
+
+***
+
+TurboLinks et jQuery, notre cauchemar à tous:
+  * https://coderwall.com/p/ypzfdw/faster-page-loads-with-turbolinks
+
+CoffeeScript pour les débutants:
+  * https://css-tricks.com/jquery-coffeescript/
+  * http://coffeescript.org/
 
 CSS ~ Image Overlay
   * http://stackoverflow.com/questions/403478/how-to-overlay-images
