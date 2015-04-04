@@ -92,3 +92,29 @@ Ci-dessous quelques précisions sur les codes réalisées.
 Le modèle de données respecte correspond à celui [[définit lors de la conception|Conception#base-de-donn%C3%A9es]], avec l'ajout d'une table `Identity` servant à l'authentification Facebook au travers de Devise+OmniAuth, et d'une table `Locality`, correspond aux correspondances NPA-Localités-Cantons de Suisse pour remplir le champ canton des événements de Facebook.
 
 ## Graph API et importation d'événements
+
+Avant de pouvoir récupérer les événements Facebook depuis leur API, il est nécessaire de créer une application Facebook via leur site web dédié aux développeurs : [Facebook Developer](https://developers.facebook.com)
+
+A noter qu'il est indispensable d'avoir un compte Facebook pour pouvoir bénéficier de l'api.
+
+Une fois la configuration de notre application faite, les données peuvent être extraites via la gem Koala. 
+
+API Graph de Facebook est la version web de l'API de Facebook. Nous utiliserons l'API Graph Explorer que Facebook met à disposition sur leur site pour pouvoir tester nos requêtes.
+
+### Processus d'importation
+
+L'objectif de cette importation est de récupérer le maximum d'événements selon la position GPS de l'utilisateur et de son type d'événements.
+
+La première requête que nous effectuerons sur Facebook est la récupération des lieux environnants : 
+
+'''HTML
+search?q="+key_word+"&type=place&center=" + latitude + "," + longitude + "&distance=40000&limit=80
+'''
+
+**key_word** était la catégorie d'événement que l'utilisateur à choisi 
+**latitude et longitude** les coordonnées de l'utilisateur 
+**distance** : Dans un rayon de 40km 
+**limit** : nous limitons la requête à 80 lieux
+
+Après avoir récupéré tous les lieux, nous allons contrôler si chaque lieu possède des événements à venir. Si oui, alors nous les stockons 1 à 1 dans notre base de données.
+
