@@ -155,8 +155,10 @@ La plupart du temps en XP avec Michael
 
 ## 2015-04-04
 
-* Mathieu [6h00]
+* Mathieu [8h00]
   * Nettoyage
   * Corrections de bugs, CSS, ... exp. token CSRF sur des formulaires ajoutés en AJAX
   * Améliorations diverses et variées
   * Ecriture Wiki
+  * Re-corrections, re-tests, re-optimisations, re-améliorations ~~> Production everywhere !
+  * NB: ce serveur de production est à la ramasse, il refuse des syntaxes Rails valides et fonctionnelles (en développement, testé et approuvé) et arrive à sortir des états de BD inconsistant avec des requêtes SQL qui ne s'exécutent qu'à moitié... ~~> :sweat_drops: 
