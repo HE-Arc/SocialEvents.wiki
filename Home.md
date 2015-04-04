@@ -14,4 +14,4 @@ Requiert un compte Facebook pour se connecter. En important des événements dep
 
 * [[Journal de travail]]
 
-* [[Commandes et utilitaires]]
+* [[Commandes, liens et utilitaires]]
