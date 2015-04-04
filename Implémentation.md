@@ -2,9 +2,64 @@
 
 L'implémentation respecte ce qui a été définit dans la [[Conception]]. Les fonctionnalités optionnelles n'ont pas été implémentées, car le budget temps a été dépassé et elles ne répondaient à aucune besoin primordial de l'application.
 
-## Organisation Rails
+## Implémentation avec Rails
+
+Ci-dessous quelques précisions sur les codes réalisées.
+
+**Modèles**
+
+| Modèles | Rôles | 
+| ---------- | ---------- |
+| EventLocation, Event, Identify et Localite | Modèles CRUD pour leurs tables respectives dans la base de données. Les recherches d'événements (profil, accueil) gère différents paramètres de recherche, filtrage et pagination (offset, limit) |
+| User | Modèle de l'utilisateur, géré par Devise, et étendu pour gérer l'authentification OmniAuth par Facebook, avec le modèle User et Identity |
+
+**Contrôleurs**
+
+| Contrôleurs | Rôles | 
+| ---------- | ---------- |
+| Application | Contrôleur de l'application, étendu par chaque contrôleur, qui vérifie des informations globales sur l'utilisateur connecté ou non |
+| Event | Gestion CRUD des événements, avec détail d'un événement, suppression d'un ou plusieurs événements. La création des événements se fait par importation, qui lance une tâche asynchrone d'importation |
+| Main | Contrôleur principal de l'index, effectuant le rendu de la page d'accueil avec événements, filtres, etc. Ce contrôleur est ensuite appelé en asynchrone avec réponse JSON pour le filtrage/recherche/scrolling dynamique côté client. |
+| OmniAuthCallback | Contrôleur de callback pour effectuant l'authentification à Facebook, avec création/màj du compte dans la base de données locale. |
+| User | Gère l'affichage du profil, avec mise à jour possible en JSON |
+
+**Vues**
+
+| Vues | Rôles | 
+| ---------- | ---------- |
+| Layout application | Défini la structure de base de la page. Charge les assets JavaScript et CSS.. Gère l'affichage des notices et des informations de première connexion. *Définit des variables globales JS pour utiliser des informations Rails côté JS lors de traitements AJAX* |
+| Events/Show | Affiche les détails d'un événement avec une carte GMaps |
+| Users/Show | Affiche le profil d'un utilisateur avec ses événements importés. Si l'utilisateur regarde son profil, il peut importer d'autres événements en asynchrone (avec information de status) et il peut supprimer des événements importés |
+| Main/Index | Affichage principal des événements avec recherche, filtrage, scroll infini, etc. Données ajoutées dynamiquement en asynchrone, côté JavaScript |
+
+**Tâches en arrière-plan Delayed Jobs**
+
+| Tâches | Rôles | 
+| ---------- | ---------- |
+| Delete Event | Tâche en arrière-plan qui supprime, quotidiennement, tous les événements plus vieux que la date du jour |
+| Import Event | Tâche principale s'occupant d'importer en arrière-plan des événements de Facebook pour un utilisateur particulier. Effectue des requêtes à l'API Graph avec la gem Koala et gère les résultats pour insérer des localisations et des événements dans la base de données (sans duplicata). |
+
+
+**Configurations**
+
+| Configurations| Rôles | 
+| ---------- | ---------- |
+| Environments/Production, Deploy/production | Configuration du mode production sur le serveur de déploiement (via capistrano) |
+| Initializers/Delayed_Job, Initializers/Tasks | Initialisation des tâches en arrière plan, avec configuration des logs `log/delayed_jobs.log` & des tâches planifiées récurrentes. |
+| Initializers/Devise | Initialisation de Devise |
+| App.yml | Configuration des secrets de l'application, non inclus dans Git |
+
+**Assets**
+
+| Assets | Rôles | 
+| ---------- | ---------- |
+| Javascript/Global, Javascript/Gmaps | Ressources JavaScript de l'application. Les traitements principaux se font dans les fichiers `main` (page principale avec recherche, filtre, scroll infini, ...), `events` (détails d'un événement) et `users` (profil et importation asychrone). Les codes sont en CoffeeScript et utilise jQuery pour des manipulations DOM, AJAX, des animations, etc. |
+| Stylesheets/Style, Stylesheets/EventsSE | Feuilles de style CSS personnalisées pour Social Events. Utilise CSS3 + HTML5, offrant quelques animations sans Javascript. Optimisé pour Google Chrome et compatible avec Firefox et InternetExplorer (dernières versions). **Design responsive avec 2 breakpoints donc 3 types de terminaux différents : desktop, tablet, phone.** |
+| Public/Images | Images statiques représentant des couvertures d'événements par défaut, utilisées lorsqu'un événement n'a pas de couverture |
 
 ## Dépendances et gems
+
+Le site utilise CoffeeScript, jQuery et jQuery UI pour le dynamisme côté client. Ils sont directement inclus avec Rails.
 
 | Gem et URL | Rôles | 
 | ---------- | ---------- |
@@ -21,17 +76,6 @@ L'implémentation respecte ce qui a été définit dans la [[Conception]]. Les f
 | GMaps4Rails 2.1.2 [GitHub](https://rubygems.org/gems/gmaps4rails/versions/2.1.2) | Gem pour intégrer Google Maps et son API en Rails et CoffeeScript |
 | jQuery Cookie [GitHub](https://github.com/carhartl/jquery-cookie) | Plugin jQuery pour gérer simplement les cookies en JavaScript côté client |
 
-
-
-
-
-
-Le site utilise CoffeeScript, jQuery et jQuery UI pour le dynamisme côté client. Ils sont directement inclus avec Rails.
-
 ## Base de données
 
 Le modèle de données respecte correspond à celui [[définit lors de la conception|Conception#base-de-donn%C3%A9es]], avec l'ajout d'une table `Identity` servant à l'authentification Facebook au travers de Devise+OmniAuth, et d'une table `Locality`, correspond aux correspondances NPA-Localités-Cantons de Suisse pour remplir le champ canton des événements de Facebook.
-
-## Design maison
-
-## 
