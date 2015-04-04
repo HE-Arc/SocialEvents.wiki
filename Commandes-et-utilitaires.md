@@ -8,4 +8,6 @@ Reset de la BD:
 
 En production:
 
+* Déploiement avec Capistrano : `cap production deploy`
+
 * Seed de la BD : ` RAILS_ENV=production rake db:seed`
