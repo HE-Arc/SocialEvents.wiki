@@ -20,6 +20,7 @@ Authentification Devise+OmniAuth+Facebook
 
 Faire des COUNT() avec des associations... _Ou comment écrire plus rapidement du code en SQL qu'utiliser Rails_:
   * http://jan.varwig.org/archive/rails-association-collection-size-though-joins
+  * https://github.com/HE-Arc/SocialEvents/blob/master/app/models/user.rb
 
 Comparaisons sans casse ILIKE avec Postgres:
   * http://stackoverflow.com/questions/19105706/rails-4-like-query-activerecord-adds-quotes
@@ -44,7 +45,7 @@ Logger les tâches de fond _Delayed Jobs_ et les lancer avec Capistrano:
   * http://stackoverflow.com/questions/6183676/delayed-job-not-logging-in-production
   * https://github.com/collectiveidea/delayed_job/wiki/Delayed-Job-tasks-for-Capistrano-3
 
-Utilisation de _Helpers_ dans des _PORO (Plain Old Ruby Object)
+Utilisation de _Helpers_ dans des _PORO (Plain Old Ruby Object)_
   * http://stackoverflow.com/questions/22124449/using-actionviewhelpersasseturlhelper-and-asset-path-in-model
 
 ![PORO (League of Legends)](http://fc08.deviantart.net/fs70/f/2013/123/3/7/poro1_by_justduet-d63wx6c.png)
