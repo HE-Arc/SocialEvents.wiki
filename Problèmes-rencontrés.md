@@ -3,7 +3,7 @@
 Une liste non exhaustive de problèmes rencontrés durant la réalisation du projet, avec leurs solutions.
 
 ## Accéder à des informations liées à Rails du côté JavaScript
-  * **Problème :** Besoin de connaître l'URL courante du serveur, car des URL AJAX commençant par `/` ramène à la racine du serveur (invalide en production) et celle commençant par l'URL directement dépendent du répertoire courante. ~> Il faut l'URL complète jusqu'à la racine !
+  * **Problème :** Besoin de connaître l'URL courante du serveur, car des URL AJAX commençant par `/` ramène à la racine du serveur (invalide en production) et celle commençant par l'URL directement dépendent du répertoire courante. ~> Il faut l'URL complète jusqu'à la racine du site !
   * **Solution :** Définir une variable globale `base_url` dans le layout de l'application, qui contient l'URL complète du serveur. Ensuite utiliser cette variable là où nécessaire.
   * **Ce qu'on en retient :** cette solution est utile et généralisée pour connaître l'ID de l'utilisateur ou le token CSRF courante lorsqu'on doit généré des éléments dynamiquement à partir d'une requête AJAX. Après réflexion, il semble être possible d'écrire du code "ERB" qui sera parsé par Rails dans du JS (c'est mieux!). Cependant, lorsqu'on reçoit des résultats en AJAX, cette solution esthétique n'est d'aucune utilité...
 
