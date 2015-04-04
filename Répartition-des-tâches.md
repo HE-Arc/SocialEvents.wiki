@@ -10,10 +10,11 @@
 
 * Maquette
 * Facebook Graph API avec Koala
+* Design CSS
 
 ## Vincent
 
 * Design CSS
 * Application Facebook Developer
-* Contenu des pages
+* Contenu des pages et dynamisme de l'application avec JavaScript
 
