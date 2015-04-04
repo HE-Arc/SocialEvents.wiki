@@ -105,7 +105,7 @@ API Graph de Facebook est la version web de l'API de Facebook. Nous utiliserons 
 
 L'objectif de cette importation est de récupérer le maximum d'événements selon la position GPS de l'utilisateur et de son type d'événements.
 
-La récupération et le stockage se fera en X étapes
+##### La récupération et le stockage se fera en 6 étapes
  1.  Récupérations des lieux environnants
  2.  Enregistrement du lieux dans la base de données
  3.  Récupérations des événements de ces lieux
@@ -113,7 +113,8 @@ La récupération et le stockage se fera en X étapes
  5.  Requête supplémentaire pour obtenir la "cover image" de l'événement
  6.  Enregistrement de l'événement dans la base de données
 
-La première requête que nous effectuerons sur Facebook est la récupération des lieux environnants : 
+
+La requête la plus intéressante est certainement la première qui permet la récupération des lieux environnants : 
 
 ```
 search?q="+key_word+"&type=place&center=" + latitude + "," + longitude + "&distance=40000&limit=80
