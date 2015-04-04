@@ -5,5 +5,6 @@ Une liste non exhaustive de problèmes rencontrés durant la réalisation du pro
 **Requêtes AJAX - Paramètres au format invalide**
   * Problème : L'utilisa
 
+| ----- | ------ |
 | Problème | Blabla |
 | Fgfd | f<dfd |
