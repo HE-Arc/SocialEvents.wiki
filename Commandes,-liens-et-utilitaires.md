@@ -12,6 +12,8 @@ En production:
 
 * Seed de la BD : ` RAILS_ENV=production rake db:seed`
 
+* Relancer les delayed jobs : ` RAILS_ENV=production bin/delayed_job restart`
+
 ***
 
 Authentification Devise+OmniAuth+Facebook
