@@ -12,7 +12,7 @@ En production:
 
 * Seed de la BD : ` RAILS_ENV=production rake db:seed`
 
-* Relancer les delayed jobs : ` RAILS_ENV=production bin/delayed_job restart`
+* Relancer les delayed jobs (fait normalement par Capistrano, mais peut ne pas fonctionner si des tâches sont en cours) : ` RAILS_ENV=production bin/delayed_job restart`
 
 ***
 
