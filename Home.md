@@ -12,6 +12,8 @@ Requiert un compte Facebook pour se connecter. En important des événements dep
 
 * [[Implémentation]]
 
+* [[Comment activer la géolocalisation sur Windows 8]]
+
 * [[Problèmes rencontrés]]
 
 * [[Journal de travail]]
