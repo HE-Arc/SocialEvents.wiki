@@ -32,7 +32,12 @@ Une liste non exhaustive de problèmes rencontrés durant la réalisation du pro
   * **Solution :** Eviter de passer par le relation, mais passer directement par le modèle lié `ModèleLié.where(condition clé étrangère).delete_all`
   * **Ce qu'on en retient :** rien, la solution de secours est moins bonne!
 
-## Requêtes AJAX - Paramètres au format invalide en GET
+## Requêtes AJAX ~> Paramètres au format invalide en GET
   * **Problème :** les URL de requêtes AJAX sont incorrectes si un des champs qui y est insérés contient un /
   * **Solution :** supprimer les slash de la requête AJAX, cela concerne uniquement la recherche (saisie utilisateur) et les champs remplis par l'application (catégorie par exemple)
   * **Ce qu'on en retient :** une utilisation de paramètres en POST dès le début aurait été plus judicieux car on se retrouve avec des URL de 5+ paramètres où du contenu peut venir de l'utilisateur (échappé bien entendu!)
+
+## Tâches en arrière-plan ~> DelayedJobs et code en cache
+  * **Problème :** Exécution d'un ancien code de tâche d'arrière-plan alors que le fichier contenant le code est à jour en production. Ce problème vient d'anciens Jobs qui n'ont pas été correctement arrêtés par les déploiements et tests.
+  * **Solution :** arrêter les jobs courants et supprimer les anciens jobs et leurs PIDs (cf. [[Commandes%2C-liens-et-utilitaires]])
+  * **Ce qu'on en retient :** sympa
