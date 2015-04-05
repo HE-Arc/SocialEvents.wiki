@@ -39,5 +39,5 @@ Une liste non exhaustive de problèmes rencontrés durant la réalisation du pro
 
 ## Tâches en arrière-plan ~> DelayedJobs et code en cache
   * **Problème :** Exécution d'un ancien code de tâche d'arrière-plan alors que le fichier contenant le code est à jour en production. Ce problème vient d'anciens Jobs qui n'ont pas été correctement arrêtés par les déploiements et tests.
-  * **Solution :** arrêter les jobs courants et supprimer les anciens jobs et leurs PIDs (cf. [[Commandes%2C-liens-et-utilitaires]])
+  * **Solution :** arrêter les jobs courants et supprimer les anciens jobs et leurs PIDs (cf. [[Commandes-liens-et-utilitaires]])
   * **Ce qu'on en retient :** sympa
