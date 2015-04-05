@@ -6,3 +6,10 @@ Sur Windows 8, il est possible que cela ne marche pas sur un autre navigateur qu
 
 **Activation dans les paramètres du PC ~> Application moderne**
 
+![Activation Localisation Windows 8](http://image.noelshack.com/fichiers/2015/14/1428258383-gps1.png)
+
+Si grisé, passer à la méthode ci-dessous.
+
+**Activation dans le panneau de configuration ~> Windows standard**
+
+![Activation Localisation Panneau de config.](http://image.noelshack.com/fichiers/2015/14/1428258383-gps2.png)
