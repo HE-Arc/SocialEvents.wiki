@@ -13,3 +13,4 @@ Si grisé, passer à la méthode ci-dessous.
 **Activation dans le panneau de configuration ~> Windows standard**
 
 ![Activation Localisation Panneau de config.](http://image.noelshack.com/fichiers/2015/14/1428258383-gps2.png)
+ 
