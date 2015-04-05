@@ -19,6 +19,10 @@ En production:
   * `RAILS_ENV=production bin/delayed_job stop`
   * ` ps -ef | grep delay | grep -v grep | awk '{print $2}' | xargs kill && rm tmp/pids/* `
 
+Référence pour l'arrêt de DelayedJobs qui gardent du code en cache:
+  * http://stackoverflow.com/questions/7759543/how-do-i-stop-delayed-job-if-im-running-it-with-the-m-monitor-option
+  * http://stackoverflow.com/questions/1971315/delayed-job-performs-not-up-to-date-code
+
 ***
 
 Authentification Devise+OmniAuth+Facebook
