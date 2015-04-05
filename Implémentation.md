@@ -7,6 +7,7 @@ L'implémentation respecte ce qui a été définit dans la [[Conception]]. Toute
 Voici quelques spécificités générales de l'implémentation de l'application :
 * Base de l'application en Rails avec requêtes et traitements métiers côté Modèles
 * Interrogation de services externes : Facebook pour authentification, Graph API Facebook pour événements
+* Importation d'événements Facebook par rapport à la localisation actuelle (technologie HTML5)
 * Recherche et filtrage d'événements dynamique avec requêtes AJAX
 * Scrolling infini dynamique avec requêtes AJAX
 * Utilisation de tâches en arrière-plan côté serveur (_background job_)
