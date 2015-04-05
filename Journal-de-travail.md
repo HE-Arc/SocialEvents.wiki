@@ -166,3 +166,12 @@ La plupart du temps en XP avec Michael
   * Ecriture Wiki
   * Re-corrections, re-tests, re-optimisations, re-améliorations ~~> Production everywhere !
   * NB: ce serveur de production est à la ramasse, il refuse des syntaxes Rails valides et fonctionnelles (en développement, testé et approuvé) et arrive à sortir des états de BD inconsistant avec des requêtes SQL qui ne s'exécutent qu'à moitié... ~~> :sweat_drops: 
+
+|
+|
+|
+|
+|
+v
+
+## The end
