@@ -12,7 +12,12 @@ En production:
 
 * Seed de la BD : ` RAILS_ENV=production rake db:seed`
 
-* Relancer les delayed jobs (fait normalement par Capistrano, mais peut ne pas fonctionner si des tâches sont en cours) : ` RAILS_ENV=production bin/delayed_job restart`
+* Relancer les delayed jobs (fait normalement par Capistrano, mais peut ne pas fonctionner si des tâches sont en cours) : 
+  * ` RAILS_ENV=production bin/delayed_job -n8 restart` (8 workers en parallèle)
+
+* Forcer l'arrêt de delayed jobs anciens (qui devraient être arrêtés tout seul mais qui reste quand même et qui garde en cache des ancienne version de code... !):
+  * `RAILS_ENV=production bin/delayed_job stop`
+  * ` ps -ef | grep delay | grep -v grep | awk '{print $2}' | xargs kill && rm tmp/pids/* `
 
 ***
 
